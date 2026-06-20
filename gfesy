@@ -1,0 +1,2 @@
+// 25
+const secret = btoa("nothing to see here");
